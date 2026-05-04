@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NetSpeed Pro</title>
+
+<style>
+
+/* Light Gradient Background */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(-45deg, #f0f9ff, #e0f2fe, #eef2ff, #f5f3ff);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color: #1e293b;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* Container */
+.container {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Button */
+button {
+  padding: 14px 40px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #60a5fa;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #3b82f6;
+  box-shadow: 0 0 10px rgba(59,130,246,0.4);
+}
+
+/* Cards */
+.cards {
+  margin-top: 40px;
+}
+
+.card {
+  display: inline-block;
+  margin: 15px;
+  padding: 30px;
+  width: 200px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  color: #2563eb;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Table */
+table {
+  margin: 40px auto;
+  border-collapse: collapse;
+  width: 70%;
+  background: rgba(255,255,255,0.7);
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #cbd5f5;
+}
+
+th {
+  background: #bfdbfe;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #475569;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>⚡ NetSpeed Pro</header>
+
+<div class="container">
+
+<h2>Test Your Internet Speed</h2>
+
+<button>Start Test</button>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ping</h3>
+<div class="value">-- ms</div>
+</div>
+
+<div class="card">
+<h3>Download</h3>
+<div class="value">-- Mbps</div>
+</div>
+
+<div class="card">
+<h3>Upload</h3>
+<div class="value">-- Mbps</div>
+</div>
+
+</div>
+
+<h2>History</h2>
+
+<table>
+<tr>
+<th>Time</th>
+<th>Ping</th>
+<th>Download</th>
+<th>Upload</th>
+</tr>
+
+<tr>
+<td>10:30 AM</td>
+<td>20 ms</td>
+<td>50 Mbps</td>
+<td>15 Mbps</td>
+</tr>
+
+<tr>
+<td>08:20 PM</td>
+<td>18 ms</td>
+<td>45 Mbps</td>
+<td>12 Mbps</td>
+</tr>
+
+</table>
+
+</div>
+
+<footer>© 2026 NetSpeed Pro</footer>
+
+</body>
+</html>
